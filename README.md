@@ -137,7 +137,7 @@ CRM/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/Rajveer-Singh95/CRM-Project.git
+git clone https://github.com/piyushkumar643489-prog/CRM-Project.git
 cd CRM-Project
 ```
 
@@ -330,7 +330,7 @@ This project is licensed under the MIT License.
 
 <div align="center">
 
-Built with ❤️ using React · Node.js · MongoDB
+Built with ❤️ by **Piyush Kumar** using React · Node.js · MongoDB
 
 ⭐ **Star this repo if you found it helpful!** ⭐
 
